@@ -84,5 +84,15 @@ All the duration tracking events will be sent under the hood. Game session metri
 
 If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference).
 
+### Integration Testing ###
+The Gravitum SDK comes with a test scene under Plugins > Gravitum > xExamples > Scenes. It includes a small script that sends up a dummy event called "sample_event" and a dummy purchase of "coins" on button press.
+
+You will see the following events on the Gravitum Admin Dashboard when you press the "Send Custom Event"
+
+(image)
+
+Congratulations. You have successfully integrated the Gravitum Analytics SDK. 
+
+
 ### Push Integration ###
 Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to adding OneSignal push messages.
