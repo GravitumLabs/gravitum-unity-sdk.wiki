@@ -12,11 +12,11 @@
 ## *SetUserId* ##
 *SetUserId* is optional method. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
-*** Parameters ***
+**Parameters**
 
 **string** *userId* - unique user Id depending on your implementation.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -27,11 +27,11 @@ Gravitum.Analytics.Init ();
 ## *SetUserName* ##
 To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-*** Parameters ***
+** Parameters **
 
 **string** *userName* - user Name depending on your implementation.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -42,11 +42,11 @@ Gravitum.Analytics.Init ();
 ## *SetUserFacebook* ##
 Set user Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
 
-*** Parameters ***
+** Parameters **
 
 **string** *facebookId* - the user Id from Facebook SDK.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -57,11 +57,11 @@ Gravitum.Analytics.Init ();
 ## *SetDevicePushToken* ##
 If you have your own push notifications service implementation, you may use *SetDevicePushToken* method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
 
-*** Parameters ***
+** Parameters **
 
 **string** *pushToken* - the push token for current user device provided from your push notification service.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -72,11 +72,11 @@ Gravitum.Analytics.Init ();
 ## *SetBirthday* ##
 The name of this method speaks for itself. Provide the user birthday via *System.DateTime* object.
 
-*** Parameters ***
+** Parameters **
 
 **System.DateTime** *date* - date of birth for current user.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -87,11 +87,11 @@ Gravitum.Analytics.Init ();
 ## *SetGender* ##
 The name of this method speaks for itself. Provide the user gender via *Analytics.Gender* enum constant.
 
-*** Parameters ***
+** Parameters **
 
 **Gravitum.Analytics.Gender** *gender* - the gender of the current user.
 
-*** Example ***
+** Example **
 
 ```cs
 
@@ -102,7 +102,7 @@ Gravitum.Analytics.Init ();
 ## *Init* ##
 The only required method you need to call to set up Gravitum Analytics. Call this in the first scene that is loaded.
 
-*** Example ***
+** Example **
 
 ```cs
 
