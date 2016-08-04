@@ -16,7 +16,7 @@
 
 **string** *userId* - unique user Id depending on your implementation.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -27,11 +27,11 @@ Gravitum.Analytics.Init ();
 ## *SetUserName* ##
 To provide the user name use *SetUserName* method with the string name. Unlike the used Id, user name may not be unique. What name to provide is up to you without any restrictions.
 
-** Parameters **
+**Parameters**
 
 **string** *userName* - user Name depending on your implementation.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -42,11 +42,11 @@ Gravitum.Analytics.Init ();
 ## *SetUserFacebook* ##
 Set user Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
 
-** Parameters **
+**Parameters**
 
 **string** *facebookId* - the user Id from Facebook SDK.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -57,11 +57,11 @@ Gravitum.Analytics.Init ();
 ## *SetDevicePushToken* ##
 If you have your own push notifications service implementation, you may use *SetDevicePushToken* method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
 
-** Parameters **
+**Parameters**
 
 **string** *pushToken* - the push token for current user device provided from your push notification service.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -72,11 +72,11 @@ Gravitum.Analytics.Init ();
 ## *SetBirthday* ##
 The name of this method speaks for itself. Provide the user birthday via *System.DateTime* object.
 
-** Parameters **
+**Parameters**
 
 **System.DateTime** *date* - date of birth for current user.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -87,11 +87,11 @@ Gravitum.Analytics.Init ();
 ## *SetGender* ##
 The name of this method speaks for itself. Provide the user gender via *Analytics.Gender* enum constant.
 
-** Parameters **
+**Parameters**
 
 **Gravitum.Analytics.Gender** *gender* - the gender of the current user.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -102,7 +102,7 @@ Gravitum.Analytics.Init ();
 ## *Init* ##
 The only required method you need to call to set up Gravitum Analytics. Call this in the first scene that is loaded.
 
-** Example **
+**Example**
 
 ```cs
 
@@ -120,13 +120,13 @@ void Start () {
 ## *SendEvent* ##
 Send an event with provided Id and event data. You will track this event in your Gravitum Developer Dashboard.
 
-*** Parameters ***
+**Parameters**
 
 **string** *eventId* - unique event Id depending on your implementation.
 
 **Dictionary<string, object>** *eventData* - You can provide any event data you want as a Dictionary. What data to send with analytics event depends on your game project.
 
-*** Example ***
+**Example**
 
 ```cs
 
@@ -140,7 +140,7 @@ Gravitum.Analytics.SendEvent ("EventName", eventData);
 ## *SendMonetaryEvent* ##
 One more specific Analytics event type is Purchase event. The common approach is to track the In-App Purchases with such kind of events. So, send this event every success In-App Purchase. Provide the product Id, price and the currency code of the real In-App Purchase. All these events you will find in one place in Gravitum Dashboard.
 
-*** Parameters ***
+**Parameters**
 
 **string** *eventId* - unique In-App product Id.
 
@@ -148,7 +148,7 @@ One more specific Analytics event type is Purchase event. The common approach is
 
 **string** *currency* - user locale currency code.
 
-*** Example ***
+**Example**
 
 ```cs
 Gravitum.Analytics.SendMonetaryEvent("coins", 0.99f, "USD");
