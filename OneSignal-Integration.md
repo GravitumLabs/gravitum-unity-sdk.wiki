@@ -7,7 +7,7 @@ The overall procedure is detailed here: [https://documentation.onesignal.com/doc
 See the procedure here: [https://documentation.onesignal.com/docs/installing-the-onesignal-sdk](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk)
 
 * Step 1: Import the plugin as described
-* Step 2: Adding code
+* Step 2: Adding code.
 
 **DO NOT** Add the Required code as described in the OneSignal docs. Please use the provided &quot;[GravitumOneSignalInit.cs](https://github.com/GravitumLabs/gravitum-unity-sdk/blob/master/GravitumOneSignalInit.cs)&quot; script by attaching it to an object in the first scene of your game.
 
@@ -26,10 +26,11 @@ See the procedure here:[https://documentation.onesignal.com/v2.0/docs/android-ge
 
 ```cs
 //OneSignal Init
-string appId = &quot;########&quot;;//Insert your OneSignal app ID (from the onesignal dashboard) here. E.g. &quot;79a1aa3c-69a4-444c-9d2a-194d16175848&quot;
-string googleProjectNumber = &quot;#######&quot;;// Insert your Google project number(also called SenderID) from the GoogleDeveloper Dashboard / Google Services Zizard here. E.g. &quot;178716085905&quot;
+string appId = "########";//Insert your OneSignal app ID (from the onesignal dashboard) here. E.g. "79a1aa3c-69a4-444c-9d2a-194d16175848";
+string googleProjectNumber = "#######";// Insert your Google project number(also called SenderID) from the GoogleDeveloper Dashboard / Google Services Zizard here. E.g. "178716085905"
 OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 ```
-* Step 2: Atttach the script to any object in the first scene of your game
+* Step 2: Attatch the script to any object in the first scene of your game
 
+### Continue Gravitum Config ###
 Please see: ( [https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)) for setting up the core Gravitum SDK.
