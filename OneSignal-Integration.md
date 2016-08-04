@@ -1,4 +1,4 @@
-Gravitum uses the OneSignal platform for processing a push notification. In order to use Gravitum&#39;s intelligent player retention features, you must integrate the OneSignal SDK with your game.
+Gravitum uses the OneSignal platform for processing a push notification. In order to use Gravitum&#39;s intelligent player retention features, you must integrate the OneSignal SDK with your game. To make things easy, we have included [an init script](https://github.com/GravitumLabs/gravitum-unity-sdk/blob/master/GravitumOneSignalInit.cs) that initializes both Gravitum & OneSignal correctly.
 
 The overall procedure is detailed here: [OneSignal Documentation](https://documentation.onesignal.com/docs/using-onesignal-in-your-unity-sdk-app)
 
