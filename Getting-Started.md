@@ -87,9 +87,11 @@ If you need more detailed information about each API, you can find all the SDK A
 ### Integration Testing ###
 The Gravitum SDK comes with a test scene under Plugins > Gravitum > xExamples > Scenes. It includes a small script that sends up a dummy event called "sample_event" and a dummy purchase of "coins" on button press.
 
+![Gravitum-ExampleScene.jpg](https://bitbucket.org/repo/ELjg5a/images/1787474264-Gravitum-ExampleScene.jpg)
+
 You will see the following events on the Gravitum Admin Dashboard when you press the "Send Custom Event"
 
-(image)
+![Gravitum-ExampleSceneEventsOk.jpg](https://bitbucket.org/repo/ELjg5a/images/251753951-Gravitum-ExampleSceneEventsOk.jpg)
 
 Congratulations. You have successfully integrated the Gravitum Analytics SDK. 
 
