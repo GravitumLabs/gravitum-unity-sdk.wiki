@@ -1,10 +1,10 @@
 Gravitum uses the OneSignal platform for processing a push notification. In order to use Gravitum&#39;s intelligent player retention features, you must integrate the OneSignal SDK with your game.
 
-The overall procedure is detailed here: [https://documentation.onesignal.com/docs/using-onesignal-in-your-unity-sdk-app](https://documentation.onesignal.com/docs/using-onesignal-in-your-unity-sdk-app)
+The overall procedure is detailed here: [OneSignal Documentation](https://documentation.onesignal.com/docs/using-onesignal-in-your-unity-sdk-app)
 
 ###Install the OneSignal Unity SDK###
 
-See the procedure here: [https://documentation.onesignal.com/docs/installing-the-onesignal-sdk](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk)
+See the procedure here: [OneSignal Documentation](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk)
 
 * Step 1: Import the plugin as described
 * Step 2: Adding code.
@@ -15,7 +15,7 @@ See the procedure here: [https://documentation.onesignal.com/docs/installing-the
 
 ### Android Configuration ###
 
-See the procedure here:[https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key](https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key)
+See the procedure here:[OneSignal Documentation](https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key)
 
 * Follow Steps 1-4 as described
 * Please note the Sender ID &amp; Project Number. We will need this to configure Gravitum as well.
@@ -33,4 +33,4 @@ OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 * Step 2: Attatch the script to any object in the first scene of your game
 
 ### Continue Gravitum Config ###
-Please see: ( [https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)) for setting up the core Gravitum SDK.
+Please see: ( [Gravitum - Getting-Started)](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)) for setting up the core Gravitum SDK.
