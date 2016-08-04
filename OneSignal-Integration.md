@@ -6,7 +6,7 @@ The overall procedure is detailed here: [OneSignal Documentation](https://docume
 
 See the procedure here: [OneSignal Documentation](https://documentation.onesignal.com/docs/installing-the-onesignal-sdk)
 
-* Step 1: Import the plugin as described
+* Step 1: Import the Unity 5 package as described
 * Step 2: Adding code.
 
 **DO NOT** Add the Required code as described in the OneSignal docs. Please use the provided &quot;[GravitumOneSignalInit.cs](https://github.com/GravitumLabs/gravitum-unity-sdk/blob/master/GravitumOneSignalInit.cs)&quot; script by attaching it to an object in the first scene of your game.
