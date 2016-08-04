@@ -95,4 +95,4 @@ Congratulations. You have successfully integrated the Gravitum Analytics SDK.
 
 
 ### Push Integration ###
-Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to adding OneSignal push messages.
+Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to [adding OneSignal](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration) for push messaging.
