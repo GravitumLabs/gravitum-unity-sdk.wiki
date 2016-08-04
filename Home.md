@@ -29,18 +29,17 @@ Now you are ready to start programming.
 
 In the first scene that is loaded when your game is opened, add the following code to an object that is enabled in the scene. You can create a new Script file or add it to an existing Script like your own *GameController* or *TitleScreenController* that you may have already created.
 
-```
-`#!C#`
 
-`void Start () {`
-    `Gravitum.Analytics.SetUserId(user_id);`
-    `Gravitum.Analytics.SetUserName(user_name);`
-    `Gravitum.Analytics.SetFacebookId(facebookId);`
-    `Gravitum.Analytics.SetDevicePushToken(gcmId);`
-    `Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);`
-    `Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));`
-    `Gravitum.Analytics.Init ();`
-`}`
+```cs
+void Start () {
+    Gravitum.Analytics.SetUserId(user_id);
+    Gravitum.Analytics.SetUserName(user_name);
+    Gravitum.Analytics.SetFacebookId(facebookId);
+    Gravitum.Analytics.SetDevicePushToken(gcmId);
+    Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);
+    Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));
+    Gravitum.Analytics.Init ();
+}
 ```
 
 **Important:** All the method calls before *Gravitum.Analytics.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
@@ -60,8 +59,7 @@ Now we are done with SDK initialization and are ready to setup events tracking.
 To send custom event use following code sample. You can provide any event data you want as a Dictionary.
 What data to send with analytics event depends on your game project. It is important that you think through the types of events you want to send up and the structure of the data associated with each event.
 
-```
-#!C#
+```cs
 //Example 1: Send a Generic test event "GenericTest"
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add ("custom_string_data", "string_data");
@@ -76,8 +74,7 @@ Gravitum.Analytics.SendEvent ("gameProgress", gameProgressData);
 ```
 One more specific Analytics event type is Monetary event. The common approach is to track In-App Purchases with this event. Please send this event for every successful In-App Purchase, provide the product Id, price and the currency code of the real In-App Purchase. All these events are colected and presented in the Purchases section of the Gravitum Dashboard.
 
-```
-#!C#
+```cs
 
 Gravitum.Analytics.SendMonetaryEvent("coins", 0.99f, "USD");
 ```
