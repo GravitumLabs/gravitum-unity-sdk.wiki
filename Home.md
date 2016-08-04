@@ -30,17 +30,17 @@ Now you are ready to start programming.
 In the first scene that is loaded when your game is opened, add the following code to an object that is enabled in the scene. You can create a new Script file or add it to an existing Script like your own *GameController* or *TitleScreenController* that you may have already created.
 
 ```
-#!C#
+`#!C#`
 
-void Start () {
-    Gravitum.Analytics.SetUserId(user_id);
-    Gravitum.Analytics.SetUserName(user_name);
-    Gravitum.Analytics.SetFacebookId(facebookId);
-    Gravitum.Analytics.SetDevicePushToken(gcmId);
-    Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);
-    Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));
-    Gravitum.Analytics.Init ();
-}
+`void Start () {`
+    `Gravitum.Analytics.SetUserId(user_id);`
+    `Gravitum.Analytics.SetUserName(user_name);`
+    `Gravitum.Analytics.SetFacebookId(facebookId);`
+    `Gravitum.Analytics.SetDevicePushToken(gcmId);`
+    `Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);`
+    `Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));`
+    `Gravitum.Analytics.Init ();`
+`}`
 ```
 
 **Important:** All the method calls before *Gravitum.Analytics.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
