@@ -1,5 +1,5 @@
 ## Gravitum Unity SDK Integration Documentation
-Gravitum is a player retention platform for game developers. Please see the pages in this Wiki to integrate the SDK with your game.
+Gravitum is a player retention platform for game developers. Please see the pages in this Wiki to integrate the Unity SDK with your game.
 
 Start Here :[Getting Started](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)
 
