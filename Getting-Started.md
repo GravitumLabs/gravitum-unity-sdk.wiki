@@ -8,7 +8,7 @@
 
 ### SDK Installation ###
 
-Start with Unity package import.
+Start with the [latest Unity package](https://github.com/GravitumLabs/gravitum-unity-sdk) import.
 Open your Unity project, then double click on the downloaded *unitypackage* file for the version of Unity you're using.
 The following import package screen will come up. Press *Import*.
 
