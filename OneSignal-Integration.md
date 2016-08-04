@@ -22,7 +22,7 @@ See the procedure here:[OneSignal Documentation](https://documentation.onesignal
 
 ### GravitumOneSignalInit.cs Configuration ###
 
-* Step 1: In the script provided with the Gravitum SDK, please enter the OneSignal app iD and Google Project number (above)
+* Step 1: In the script provided with the Gravitum SDK, please enter the OneSignal app iD and Google Project number / Sender ID (obtained above)
 
 ```cs
 //OneSignal Init
