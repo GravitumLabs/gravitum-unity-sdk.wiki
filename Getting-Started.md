@@ -83,3 +83,6 @@ Gravitum.Analytics.SendMonetaryEvent("coins", 0.99f, "USD");
 All the duration tracking events will be sent under the hood. Game session metrics are available on your Gravitum Developer Dashboard.
 
 If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference).
+
+### Push Integration ###
+Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to adding OneSignal push messages.
