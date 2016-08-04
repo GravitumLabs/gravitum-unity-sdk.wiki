@@ -21,7 +21,7 @@ You have to provide Google Cloud Messaging Sender Id for Android platform.
 ![screen4.png](https://bitbucket.org/repo/ELjg5a/images/3808901120-screen4.png)
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
-*Sender ID* you can find in your Google Play Developer Console (more information [here](https://bitbucket.org/autopushteam/sravitum-unity-sdk/wiki/Android%20Platform%20Setup)).
+*Sender ID* can be found in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
 
 Now you are ready to start programming.
 
@@ -82,4 +82,4 @@ Gravitum.Analytics.SendMonetaryEvent("coins", 0.99f, "USD");
 **Important:** You shouldn't send any event for tracking session length.
 All the duration tracking events will be sent under the hood. Game session metrics are available on your Gravitum Developer Dashboard.
 
-If you need more detailed information about each API, you can find all the SDK API References [here](https://bitbucket.org/autopushteam/gravitum-unity-sdk/wiki/API%20Reference).
+If you need more detailed information about each API, you can find all the SDK API References [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference).
