@@ -7,5 +7,5 @@ Integrate the OneSignal Push Notifications SDK with Gravitum: [OneSignal Integra
 
 Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
 
-Gravitup Reference: [API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference)
+Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference)
 
