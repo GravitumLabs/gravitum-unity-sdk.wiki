@@ -26,11 +26,13 @@ See the procedure here:[OneSignal Documentation](https://documentation.onesignal
 
 ```cs
 //OneSignal Init
-string appId = "########";//Insert your OneSignal app ID (from the onesignal dashboard) here. E.g. "79a1aa3c-69a4-444c-9d2a-194d16175848";
+string appId = "########";//Insert your OneSignal app ID (from the OneSignal dashboard) here. E.g. "79a1aa3c-69a4-444c-9d2a-194d16175848";
 string googleProjectNumber = "#######";// Insert your Google project number(also called SenderID) from the GoogleDeveloper Dashboard / Google Services Wizard here. E.g. "178716085905"
 OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 ```
 * Step 2: Attach the script to any object in the first scene of your game
+* Note: You may come across the compile error: "namespace name `OneSignalPush' could not be found.". Fix this by Dragging the Assets > OneSignal folder into the Assets directory.  > Plugins
+![MoveOnesignalUnderPlugins.jpg](https://bitbucket.org/repo/ELjg5a/images/2929741769-MoveOnesignalUnderPlugins.jpg)
 
 ### Continue Gravitum Config ###
 Please see: ( [Gravitum - Getting-Started)](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)) for setting up the core Gravitum SDK.
