@@ -30,7 +30,7 @@ string googleProjectNumber = "#######";// Insert your Google project number(also
 OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 ```
 * Step 2: Attach the script to any object in the first scene of your game
-* Note: You may come across the compile error: "namespace name `OneSignalPush' could not be found.". Fix this by Dragging the Assets > OneSignal folder into the Assets > Plugins directory.  
+* **Note**: You may come across the compile error: "namespace name `OneSignalPush' could not be found.". Fix this by Dragging the Assets > OneSignal folder into the Assets > Plugins directory.  
 
 ![MoveOnesignalUnderPlugins.jpg](https://bitbucket.org/repo/ELjg5a/images/2929741769-MoveOnesignalUnderPlugins.jpg)
 
