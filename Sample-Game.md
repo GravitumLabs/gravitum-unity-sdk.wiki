@@ -14,8 +14,9 @@ You will see the following events on the Gravitum Admin Dashboard when you press
 
 ![Gravitum-ExampleSceneEventsOk.jpg](https://bitbucket.org/repo/ELjg5a/images/251753951-Gravitum-ExampleSceneEventsOk.jpg)
 
-Congratulations. You have successfully integrated the Gravitum Analytics SDK. 
+At this point, the SDK is working silently under the hood and custom events and purchases are being sent to the server.
 
 
-### Push Integration ###
+
+### Next Step - Push Integration ###
 Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to [adding OneSignal](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration) for push messaging.
