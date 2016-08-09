@@ -3,7 +3,7 @@ Gravitum is a player retention platform for game developers. Please see the page
 
 Start Here :[Getting Started](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)
 
-Test Your Integration :[Sample Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)
+Test Your Integration :[Sample Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Sample-Game)
 
 Integrate the OneSignal Push Notifications SDK with Gravitum: [OneSignal Integration](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration)
 
