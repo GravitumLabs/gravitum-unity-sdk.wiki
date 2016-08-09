@@ -17,6 +17,6 @@ If succeeded, the next popup will appear
 
 The **Sender ID** is also known as the Project Number. You'll need this later in the SDK installation guide.
 
-Now it's time to dive back into Unity, configure all Gravitum Unity SDK settings and start to programming your game-specific logic.
+Now that you have Get your Google Server API key and project number & it is time to setup the OneSignal push notification service.
 
-Next step goes [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+Download & Install the OneSignal SDK: [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
