@@ -1,10 +1,5 @@
 *Gravitum* is a high volume and reliable player retention platform for mobile applications. We support all major native and mobile platforms by providing dedicated SDKs for each platform. And an online dashboard for analytics monitoring and push campaigns flow setup.
 
-### Platform Specific Configuration ###
-
-* If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console.
-
-* iOS Coming Soon.
 
 ### SDK Installation ###
 
