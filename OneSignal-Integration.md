@@ -36,4 +36,7 @@ OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 ![MoveOnesignalUnderPlugins.jpg](https://bitbucket.org/repo/ELjg5a/images/2929741769-MoveOnesignalUnderPlugins.jpg)
 
 ### Continue Gravitum Config ###
-Please see: ( [Gravitum - Getting-Started)](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)) for setting up the core Gravitum SDK.
+If you have followed the steps you should have setup the core [Gravitum Analytics SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started) and integrated [Push Notifications](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+
+You are now ready to start using all the available Gravitum methods (user identifiers, custom events, purchase events) to capture and influence player behaviour.
+Please see: [Gravitum - API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference) to setup data capture throughout your game.
