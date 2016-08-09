@@ -1,6 +1,12 @@
 Gravitum uses the OneSignal platform for processing a push notification. In order to use Gravitum&#39;s intelligent player retention features, you must integrate the OneSignal SDK with your game. To make things easy, we have included [an init script](https://github.com/GravitumLabs/gravitum-unity-sdk/blob/master/GravitumOneSignalInit.cs) that initializes both Gravitum & OneSignal correctly.
 
-The overall procedure is detailed here: [OneSignal Documentation](https://documentation.onesignal.com/docs/using-onesignal-in-your-unity-sdk-app)
+### Configure GCM for Android ###
+See [OneSignal Android Config Documentation](https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key)
+
+* Steps 1-3: Obtain Google Server API Keys and Google Project Number
+If you have been following our steps you should have done this in the [last step](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup).
+
+* Step 4: Configure GCM Keys on the OneSignal Dashboard
 
 ###Install the OneSignal Unity SDK###
 
@@ -12,13 +18,6 @@ See the procedure here: [OneSignal Documentation](https://documentation.onesigna
 **DO NOT** Add the Required code as described in the OneSignal docs Step 2. Please use the provided &quot;[GravitumOneSignalInit.cs](https://github.com/GravitumLabs/gravitum-unity-sdk/blob/master/GravitumOneSignalInit.cs)&quot; script by attaching it to an object in the first scene of your game.
 
 * Step 3: Android Setup. Follow the instructions especially regarding Google Play Services Libraries
-
-### Android Configuration ###
-
-See the procedure here:[OneSignal Documentation](https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key)
-
-* Follow Steps 1-4 as described
-* Please note the Sender ID &amp; Project Number. We will need this to configure Gravitum as well.
 
 ### GravitumOneSignalInit.cs Configuration ###
 
