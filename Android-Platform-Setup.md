@@ -15,8 +15,8 @@ If succeeded, the next popup will appear
 
 ![screen7.png](https://bitbucket.org/repo/ELjg5a/images/1790297780-screen7.png)
 
-The **Sender ID** is also known as the Project Number. You'll need this later in the SDK installation guide.
+Note down your **Google Server API key** and  **Sender ID** . The Sender ID is also known as the Project Number. You'll need these in the next step when you install the OneSignal SDK.
 
-Now that you have Get your Google Server API key and project number & it is time to setup the OneSignal push notification service.
+Now that you have your Google Server API key and project number & it is time to setup the OneSignal push notification service.
 
-Download & Install the OneSignal SDK: [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+Next Step: [Integrate the OneSignal SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
