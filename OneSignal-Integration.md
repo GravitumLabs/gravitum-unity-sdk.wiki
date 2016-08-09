@@ -35,6 +35,13 @@ OneSignal.Init(appId, googleProjectNumber, HandleNotification);
 
 ![MoveOnesignalUnderPlugins.jpg](https://bitbucket.org/repo/ELjg5a/images/2929741769-MoveOnesignalUnderPlugins.jpg)
 
+### Build & Send a Test Push
+Build & Run your game on an Android device for testing. Once your game is running on a device go to the OneSignal dashboard to send a test push message.
+
+There are many ways to do this on OneSignal. For testing, you can go to to Users>All Users. Find the device you are using and add it as a test user:
+![OneSignal Add Test User](https://bitbucket.org/repo/ELjg5a/images/1734331493-Os-add%20test%20users.jpg)
+
+
 ### Integrate Gravitum in the rest of your game ###
 If you have followed the steps you should have setup the core [Gravitum Analytics SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started) and integrated [Push Notifications](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
 
