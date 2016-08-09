@@ -3,8 +3,8 @@ Gravitum uses the OneSignal platform for processing a push notification. In orde
 ### Configure GCM for Android ###
 See [OneSignal Android Config Documentation](https://documentation.onesignal.com/v2.0/docs/android-generating-a-gcm-push-notification-key)
 
-* Steps 1-3: Obtain Google Server API Keys and Google Project Number
-If you have been following our steps you should have done this in the [last step](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup).
+* Steps 1-3: Obtain Google Server API Keys and Google Project Number.
+If you have been following our steps you should have done this in the [last step](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup). You do not need to do it again. 
 
 * Step 4: Configure GCM Keys on the OneSignal Dashboard
 
