@@ -7,9 +7,9 @@ Start Here :[Getting Started](https://github.com/GravitumLabs/gravitum-unity-sdk
 Test Your Integration :[Sample Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Sample-Game)
 
 ### Add Push Notifications
-Integrate the OneSignal Push Notifications SDK with Gravitum: [OneSignal Integration](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration)
-
 Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
+
+Integrate the OneSignal Push Notifications SDK with Gravitum: [OneSignal Integration](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration)
 
 ###API Reference
 Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference)
