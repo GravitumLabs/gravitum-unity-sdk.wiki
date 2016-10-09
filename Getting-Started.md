@@ -7,12 +7,12 @@ Start with the [latest Unity package](https://github.com/GravitumLabs/gravitum-u
 Open your Unity project, then double click on the downloaded *unitypackage* file for the version of Unity you're using.
 The following import package screen will come up. Press *Import*.
 
-![screen1.png](https://bitbucket.org/repo/ELjg5a/images/3409294189-screen1.png)
+![screen1.png](http://gravitum.com/images/github/Unity/3409294189-screen1.png)
 
 The second step is to provide basic settings to Gravitum Settings.
 Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in your Unity editor.
 
-![screen4.png](https://bitbucket.org/repo/ELjg5a/images/3808901120-screen4.png)
+![screen4.png](http://gravitum.com/images/github/Unity/3808901120-screen4.png)
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 If you have a Google *Sender ID* enter it here otherwise leave it blank for now.
