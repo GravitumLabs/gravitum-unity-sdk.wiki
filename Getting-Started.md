@@ -21,7 +21,8 @@ Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in
 ![screen4.png](http://gravitum.com/images/github/Unity/3808901120-screen4.png)
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
-*Sender ID* you can find in your Google Play Developer Console (more information [here](https://bitbucket.org/autopushteam/sravitum-unity-sdk/wiki/Android%20Platform%20Setup)).
+*Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
+
 
 Now you are ready to start programming.
 
