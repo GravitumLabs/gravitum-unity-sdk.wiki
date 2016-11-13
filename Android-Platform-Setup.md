@@ -19,4 +19,4 @@ Note down your **Google Server API key** and  **Sender ID** . The Sender ID is a
 
 Now it's time to dive into Unity, configure all Gravitum Unity SDK settings and start to programming your game-specific logic.
 
-Next Step: [here] [Integrate the OneSignal SDK](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration). 
+Next Step: [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started). 
