@@ -16,12 +16,12 @@ The following import package screen will come up. Press *Import*.
 ![screen1.png](http://gravitum.com/images/github/Unity/3409294189-screen1.png)
 
 The second step is to provide basic settings to Gravitum Settings.
-Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in your Unity editor.
+Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in your Unity editor. You have to provide Google Cloud Messaging Sender Id for Android platform.
 
 ![screen4.png](http://gravitum.com/images/github/Unity/3808901120-screen4.png)
 
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
-If you have a Google *Sender ID* enter it here otherwise leave it blank for now.
+*Sender ID* you can find in your Google Play Developer Console (more information [here](https://bitbucket.org/autopushteam/sravitum-unity-sdk/wiki/Android%20Platform%20Setup)).
 
 Now you are ready to start programming.
 
