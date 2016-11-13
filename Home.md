@@ -6,10 +6,11 @@ Start Here :[Getting Started](https://github.com/GravitumLabs/gravitum-unity-sdk
 
 Test Your Integration :[Sample Game](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Sample-Game)
 
-### Add Push Notifications
-Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
-
 
 ###API Reference
 Gravitum Reference: [API Reference](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/API-Reference)
+
+
+### Add Push Notifications
+Android Setup: [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)
 
