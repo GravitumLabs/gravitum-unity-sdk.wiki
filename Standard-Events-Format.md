@@ -106,7 +106,7 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with the standard ParameterScreenName as the the event
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterScreenName":"Screen 1");
+eventData.Add("ParameterScreenName", "Screen 1");
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -134,9 +134,9 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterLevel" : 2);
-eventData.Add("ParameterSubLevel" : 4);
-eventData.Add("ParameterScore" : 110);
+eventData.Add("ParameterLevel", 2);
+eventData.Add("ParameterSubLevel", 4);
+eventData.Add("ParameterScore", 110);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -161,9 +161,9 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterLevel" : 3);
-eventData.Add("ParameterSubLevel" : 2);
-eventData.Add("ParameterScore" : 230);
+eventData.Add( "ParameterLevel", 3);
+eventData.Add("ParameterSubLevel", 2);
+eventData.Add("ParameterScore", 230);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -188,9 +188,9 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterLevel" : 2);
-eventData.Add("ParameterSubLevel" : 4);
-eventData.Add("ParameterScore" : 110);
+eventData.Add("ParameterLevel", 2);
+eventData.Add("ParameterSubLevel", 4);
+eventData.Add("ParameterScore", 110);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -213,7 +213,7 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterAchievmentID" : "Special Axe");
+eventData.Add("ParameterAchievmentID", "Special Axe");
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -242,14 +242,14 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterValue" : 200);
-eventData.Add("ParameterCurrency" : "Gold Coins");
+eventData.Add("ParameterValue", 200);
+eventData.Add("ParameterCurrency", "Gold Coins");
 
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("SpentVirtualCurrency" : eventData);
+Gravitum.Analytics.SendEvent ("SpentVirtualCurrency", eventData);
 
 
 }
@@ -272,13 +272,13 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterCurrency" : "Gems");
-eventData.Add("ParameterValue" : 20);
+eventData.Add( "ParameterCurrency", "Gems");
+eventData.Add("ParameterValue", 20);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EarnedVirtualCurrency" : eventData);
+Gravitum.Analytics.SendEvent ("EarnedVirtualCurrency", eventData);
 
 }
 
@@ -322,7 +322,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterItemName" : "10k Pack");
+eventData.Add("ParameterItemName", "10k Pack");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -348,7 +348,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
+eventData.Add("ParameterSocialNetwork", "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -369,7 +369,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
+eventData.Add("ParameterSocialNetwork", "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -392,7 +392,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
+eventData.Add("ParameterSocialNetwork", "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
