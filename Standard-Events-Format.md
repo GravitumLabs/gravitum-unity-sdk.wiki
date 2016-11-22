@@ -93,7 +93,7 @@ Gravitum.Analytics.SendEvent ("TutorialComplete", eventData);
 **2.** Game Navigation
 ------
 
-a) **ScreenSelected** :  When the player navigates to a particular screen in the game.
+a) **Navigation** :  When the player navigates to a particular screen in the game.
 
 ```cs
 { 
@@ -106,12 +106,12 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with the standard ParameterScreenName as the the event
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterScreenName", "Screen 1");
+eventData.Add("ParameterNavigation", "Screen 1");
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("ScreenSelected", eventData);
+Gravitum.Analytics.SendEvent ("Navigation", eventData);
 
 }
 
