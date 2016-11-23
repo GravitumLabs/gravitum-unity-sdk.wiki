@@ -19,8 +19,7 @@ At this point, the SDK is working silently under the hood and custom events and 
 
 
 ### Next Step - Push Integration ###
-Gravitum uses the OneSignal platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can now setup push notifications as your next step. 
+Gravitum uses its own platform to send push messages. Once you are seeing events arriving on the Gravitum admin dashboard, you can proceed to Gravitum Push Setup for push messaging.
 
 If you do not have not setup Google Cloud Messaging(GCM) for  your game previously, proceed to [GCM Setup](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup).
 
-If you already have a GCM Server API Key and Google Project Number for your game proceed directly to [adding OneSignal](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/OneSignal-Integration).
