@@ -8,6 +8,6 @@ First, you need to fill the corresponding fields in Xcode target settings: signe
 
 And second - (in Capabilities) you need to turn on Push Notifications and Remote Notifications at Background Modes
 
-![Unity-iPhone_xcodeproj_settings.png](http://gravitum.com/images/github/Unity/488531233-UnityiPhone_xcodeproj_settings.png)
+![Unity-iPhone_xcodeproj_settings.png](http://gravitum.com/images/github/Unity/488531233-Unity-iPhone_xcodeproj_settings.png)
 
 That's it! 
