@@ -4,7 +4,7 @@
 
 * If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console.
 
-* If you will be releasing your game on iOS platform, follow this [guide](https://bitbucket.org/autopushteam/gravitum-unity-sdk/wiki/iOS%20Platform%20Setup) to set up the required settings in the Apple Developer Console.
+* If you will be releasing your game on iOS platform, follow this [guide](http://gravitum.com/images/github/Unity/488531233-Unity-iPhone_xcodeproj_settings.png) to set up the required settings in the Apple Developer Console.
 
 
 ### SDK Installation ###
