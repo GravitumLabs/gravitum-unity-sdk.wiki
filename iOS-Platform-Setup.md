@@ -1,6 +1,6 @@
 ## iOS Platform Setup ##
 
-When your game-specific logic will have be done with configured Gravitum Unity SDK settings ([link to those instructions](https://bitbucket.org/autopushteam/gravitum-unity-sdk/wiki/Getting%20Started)), you can make a build on iOS platform. Reveal project in Xcode. And there are two steps to complete platform setup:
+When your game-specific logic will have be done with configured Gravitum Unity SDK settings ([link to those instructions](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started)), you can make a build on iOS platform. Reveal project in Xcode. And there are two steps to complete platform setup:
 
 First, you need to fill the corresponding fields in Xcode target settings: signed certificate (Developer ID) and attached to it bundle id.  
 
