@@ -5,7 +5,7 @@ Make sure you have followed the procedure in [Getting Started](https://github.co
 
 ### Test Game
 The Gravitum SDK comes with a test scene under the Plugins > Gravitum > xExamples > Scenes folder. It includes a small script that sends up a dummy event called "sample_event" and a dummy purchase of "coins" on button press.
-![Gravitum-ExampleScene.jpg](https://bitbucket.org/repo/ELjg5a/images/1787474264-Gravitum-ExampleScene.jpg)
+![Gravitum-ExampleScene.jpg](http://gravitum.com/images/github/Unity/GravitumExampleScene.jpg)
 
 Build & run this scene as a test game and run it on an android device. If you have initialized the SDK properly above, sample events will be sent to the server on button press.
 
