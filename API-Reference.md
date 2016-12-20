@@ -39,7 +39,7 @@ Gravitum.Analytics.SetUserName(user_name);
 Gravitum.Analytics.Init ();
 ```
 
-## *SetUserFacebook* ##
+## *SetFacebookId* ##
 Set user Facebook Id via *SetFacebookId* method call. The common approach if to get the user Facebook Id from Facebook SDK itself and provide it to Gravitum Analytics.
 
 **Parameters**
