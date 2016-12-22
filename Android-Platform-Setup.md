@@ -17,6 +17,26 @@ If succeeded, the next popup will appear
 
 Note down your **Google Server API key** and  **Sender ID** . The Sender ID is also known as the Project Number. You'll need this later in the SDK installation guide.
 
+The **Server API Key** is the Android push token that will be required in the admin section setup of the project.
+
+Let's start the push notifications setup for the [Admin Section](https://admin.gravitum.com) now that you have the Server API Key from the previous GCM section setup. 
+
+ Select Projects in Admin Dashboard
+
+![](http://gravitum.com/images/github/Android/ProjectsDashboard.png)
+
+ Select List in Project sections
+
+![](http://gravitum.com/images/github/Android/ProjectsDashboard2.png)
+
+ Select the Android Icon 
+
+![](http://gravitum.com/images/github/Android/ProjectsDashboard3.png)
+
+ Enter your Android Push Token which you received in the previous GCM Section setup. 
+
+![](http://gravitum.com/images/github/Android/ProjectsDashboard4.png)
+
 Now it's time to dive into Unity, configure all Gravitum Unity SDK settings and start to programming your game-specific logic.
 
 Next Step: [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Getting-Started). 
