@@ -5,6 +5,7 @@
 * *SetDevicePushToken*
 * *SetBirthday*
 * *SetGender*
+* *SetCustomProperties*
 * *Init*
 * *SendEvent*
 * *SendMonetaryEvent*
@@ -98,6 +99,28 @@ The name of this method speaks for itself. Provide the user gender via *Analytic
 Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);
 Gravitum.Analytics.Init ();
 ```
+
+## *SetCustomProperties* ##
+You can set custom unique fields for each user.
+
+**Parameters**
+
+**Dictionary<string, object>** *properties* - this property will be used for filtering the segments from the audience of your application. Important: You can set up to 15 custom fields for each user.
+
+**Example**
+
+```cs
+
+Dictionary<string, object> properties = new Dictionary<string, object> ();
+properties.Add ("film", "KillBill");
+properties.Add ("color", "Red");
+
+Gravitum.Analytics.SetCustomProperties (properties);
+Gravitum.Analytics.Init ();
+```
+
+
+
 
 ## *Init* ##
 The only required method you need to call to set up Gravitum Analytics. Call this in the first scene that is loaded.
