@@ -112,8 +112,8 @@ You can set custom unique fields for each user.
 ```cs
 
 Dictionary<string, object> properties = new Dictionary<string, object> ();
-properties.Add ("GameVersion", "v1.2");
-properties.Add ("Release", 3);
+properties.Add ("playerProperty1", "Ginger");
+properties.Add ("playerProperty2", 36);
 
 Gravitum.Analytics.SetCustomProperties (properties);
 Gravitum.Analytics.Init ();
