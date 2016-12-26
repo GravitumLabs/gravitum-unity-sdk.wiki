@@ -105,15 +105,15 @@ You can set custom unique fields for each user.
 
 **Parameters**
 
-**Dictionary<string, object>** *properties* - this property will be used for filtering the segments from the audience of your application. Important: You can set up to 15 custom fields for each user.
+**Dictionary<string, object>** *properties* - this property will be used for filtering the segments from the audience of your application. Important: **You can set up to 15 custom fields for each user**.
 
 **Example**
 
 ```cs
 
 Dictionary<string, object> properties = new Dictionary<string, object> ();
-properties.Add ("film", "KillBill");
-properties.Add ("color", "Red");
+properties.Add ("GameVersion", "v1.2");
+properties.Add ("Release", 3);
 
 Gravitum.Analytics.SetCustomProperties (properties);
 Gravitum.Analytics.Init ();
