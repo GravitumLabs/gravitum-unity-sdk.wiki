@@ -39,6 +39,12 @@ void Start () {
     Gravitum.Analytics.SetDevicePushToken(gcmId);
     Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);
     Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));
+
+    Dictionary<string, object> properties = new Dictionary<string, object> ();
+    properties.Add ("GameVersion", "v1.2");
+    properties.Add ("Release", 3);
+    Gravitum.Analytics.SetCustomProperties (properties);
+    
     Gravitum.Analytics.Init ();
 }
 ```
@@ -54,6 +60,8 @@ void Start () {
 * If you have your own push notifications service implementation, you may use *SetDevicePushToken* method to provide the unique Id for each user device. If you don't pass any particular token, the Gravitum will generate push token by itself according to the Google Cloud Messaging SenderId you provided with the Init method.
 
 * Last two *SetBirthday* and *SetGender* speak for themselves. Provide the user birthday via *System.DateTime* object and user gender via Gravitum.Analytics.Gender enum.
+
+* You can set custom unique fields for each user. This fields will be used for filtering the segments from the audience of your application. **Important:** You can set up to 15 custom fields for each user.
 
 Now we are done with SDK initialization and are ready to setup events tracking.
 
