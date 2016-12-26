@@ -43,7 +43,6 @@ void Start () {
     Dictionary<string, object> properties = new Dictionary<string, object> ();
     properties.Add ("playerProperty1", "Ginger");
     properties.Add ("playerProperty2", 36);
-
     Gravitum.Analytics.SetCustomProperties (properties);
     
     Gravitum.Analytics.Init ();
