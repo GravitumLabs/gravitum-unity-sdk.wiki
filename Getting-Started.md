@@ -48,7 +48,7 @@ void Start () {
 }
 ```
 
-**Important:** All the method calls before *Gravitum.Analytics.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
+**Important:** All the method calls before *Gravitum.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
 
 * The very first optional method is *SetUserId*. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
@@ -94,4 +94,4 @@ If you need more detailed information about each API, you can find all the SDK A
 
 ### Integration Testing ###
 The next step is to test that the SDK is sending data up to our server. The Gravitum SDK comes with a test scene to test successful integration.
-Next Step: [Sample Scene](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Sample-Game)
+Next Step: [Sample Scene](test project)
