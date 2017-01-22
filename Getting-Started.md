@@ -15,16 +15,13 @@ Open your Unity project, then double click on the downloaded *unitypackage* file
 The following import package screen will come up. Press *Import*.
 
 ![screen1.png](http://gravitum.com/images/github/Unity/3409294189-screen1.png)
-* If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console. 
+* If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console for Push notifications and android installation steps below for usage. 
  
 The second step is to provide basic settings to Gravitum Settings.
 Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in your Unity editor. You have to provide Google Cloud Messaging Sender Id for Android platform.
-* If you will be releasing your game on iOS platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/iOS-Platform-Setup) to set up the required settings in the Apple Developer Console.
+* If you will be releasing your game on iOS platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/iOS-Platform-Setup) to set up the required settings in the Apple Developer Console for Push Notifications and iOS installation steps below for usage.
  
 ![screen4.png](http://gravitum.com/images/github/Unity/3808901120-screen4.png)
-
-You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
-*Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
 
 Now you are ready to start programming.
 
