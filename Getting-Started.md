@@ -1,25 +1,15 @@
 *Gravitum* is a high volume and reliable player retention platform for mobile applications. We support all major native and mobile platforms by providing dedicated SDKs for each platform. And an online dashboard for analytics monitoring and push campaigns flow setup.
 
+This is a getting started guide for utilizing Gravitum SDK for enterprise.
+
 ### Platform Specific Configuration ###
 
-* If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console.
+* If you will be releasing your game on Android platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup) to set up the required settings in Google Play Developer Console for Push notifications and android installation steps below for usage. 
 
-* If you will be releasing your game on iOS platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/iOS-Platform-Setup) to set up the required settings in the Apple Developer Console.
+* If you will be releasing your game on iOS platform, follow this [guide](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/iOS-Platform-Setup) to set up the required settings in the Apple Developer Console for Push Notifications and iOS installation steps below for usage.
 
 
-### SDK Installation ###
-
-Start with the [latest Unity package](https://github.com/GravitumLabs/gravitum-unity-sdk) import.
-Open your Unity project, then double click on the downloaded *unitypackage* file for the version of Unity you're using.
-The following import package screen will come up. Press *Import*.
-
-![screen1.png](http://gravitum.com/images/github/Unity/3409294189-screen1.png)
-
-The second step is to provide basic settings to Gravitum Settings.
-Open Gravitum Settings by pressing menu *Window -> Gravitum -> Edit Settings* in your Unity editor. You have to provide Google Cloud Messaging Sender Id for Android platform.
-
-![screen4.png](http://gravitum.com/images/github/Unity/3808901120-screen4.png)
-
+### SDK Installation for Android ###
 You can find the *App Token* and *App Secret* in your Gravitum Developer Dashboard.
 *Sender ID* you can find in your Google Play Developer Console (more information [here](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Android-Platform-Setup)).
 
@@ -32,24 +22,10 @@ In the first scene that is loaded when your game is opened, add the following co
 
 
 ```cs
-void Start () {
-    Gravitum.Analytics.SetUserId(user_id);
-    Gravitum.Analytics.SetUserName(user_name);
-    Gravitum.Analytics.SetFacebookId(facebookId);
-    Gravitum.Analytics.SetDevicePushToken(gcmId);
-    Gravitum.Analytics.SetGender(Gravitum.Analytics.Gender.Male);
-    Gravitum.Analytics.SetBirthday(new System.DateTime(1985, 5, 16, 0, 0, 0, 0, System.DateTimeKind.Utc));
-
-    Dictionary<string, object> properties = new Dictionary<string, object> ();
-    properties.Add ("playerProperty1", "Ginger");
-    properties.Add ("playerProperty2", 36);
-    Gravitum.Analytics.SetCustomProperties (properties);
-    
-    Gravitum.Analytics.Init ();
-}
+LUA CODE
 ```
 
-**Important:** All the method calls before *Gravitum.Analytics.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
+**Important:** All the method calls before *Gravitum.Init* are optional methods. These methods used to set additional user metadata. Let's take a brief review of the optional methods.
 
 * The very first optional method is *SetUserId*. You may provide your own user id in certain cases (e.g. you want to use Google Play Services/Game Center player id as the unique user id for Gravitum service or you have your own web server with the custom player authentication), otherwise, it will be generated automatically. Just make sure, that the Id you provide will be unique for each user.
 
@@ -95,4 +71,4 @@ If you need more detailed information about each API, you can find all the SDK A
 
 ### Integration Testing ###
 The next step is to test that the SDK is sending data up to our server. The Gravitum SDK comes with a test scene to test successful integration.
-Next Step: [Sample Scene](https://github.com/GravitumLabs/gravitum-unity-sdk/wiki/Sample-Game)
+Next Step: [Sample Scene](test project)
